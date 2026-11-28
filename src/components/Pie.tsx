@@ -58,6 +58,18 @@ export function Pie() {
                 </a>
               </li>
             ))}
+            {SITIO.redes.map((r) => (
+              <li key={r.url}>
+                <a href={r.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-10 items-center underline underline-offset-4 hover:text-white md:min-h-0">
+                  {r.nombre}
+                </a>
+              </li>
+            ))}
+            <li>
+              <a href={SITIO.dejarOpinionUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-10 items-center underline underline-offset-4 hover:text-white md:min-h-0">
+                Dejanos tu opinión en Google
+              </a>
+            </li>
           </ul>
         </div>
         <div>

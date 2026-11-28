@@ -95,6 +95,9 @@ export default function Contacto() {
         </div>
         <a href={SITIO.opinionesUrl} target="_blank" rel="noopener noreferrer" className="mt-1 inline-block py-2.5 font-semibold text-verde hover:underline">
           Ver opiniones en Google →
+        </a>{" "}
+        <a href={SITIO.dejarOpinionUrl} target="_blank" rel="noopener noreferrer" className="mt-1 ml-4 inline-block py-2.5 font-semibold text-verde hover:underline">
+          Dejar mi opinión →
         </a>
       </section>
     </div>

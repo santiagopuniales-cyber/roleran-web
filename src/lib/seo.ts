@@ -38,6 +38,8 @@ export function datosNegocio() {
     },
     geo: { "@type": "GeoCoordinates", latitude: SITIO.coordenadas.lat, longitude: SITIO.coordenadas.lng },
     hasMap: SITIO.mapaUrl,
+    // Ficha de Maps y redes: le confirman a Google que todo es el mismo negocio.
+    sameAs: [SITIO.mapaUrl, ...SITIO.redes.map((r) => r.url)],
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
@@ -64,7 +66,11 @@ export function datosNegocio() {
       },
     ],
     currenciesAccepted: "UYU",
-    areaServed: { "@type": "Country", name: "Uruguay" },
+    // Envío sin costo en Montevideo (igual que «Áreas de servicio» de la ficha); se vende a todo el país.
+    areaServed: [
+      { "@type": "City", name: "Montevideo" },
+      { "@type": "Country", name: "Uruguay" },
+    ],
   };
 }
 

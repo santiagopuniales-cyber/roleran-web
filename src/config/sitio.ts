@@ -34,9 +34,12 @@ export const SITIO = {
     paisNombre: "Uruguay",
   },
   coordenadas: { lat: -34.8870993, lng: -56.1686526 },
-  /** Enlace para abrir el lugar en Google Maps (busca por dirección para no depender de la ficha sin reclamar). */
-  mapaUrl: "https://www.google.com/maps/search/?api=1&query=Mart%C3%ADn+Garc%C3%ADa+2287%2C+11800+Montevideo%2C+Uruguay",
-  opinionesUrl: "https://www.google.com/maps/search/?api=1&query=Roleran+Mart%C3%ADn+Garc%C3%ADa+2287+Montevideo",
+  /** Ficha de Google Maps «Bazar Roleran» (reclamada y verificada desde 11/2026): abre el lugar con sus opiniones.
+   *  Enlazarla desde la web y desde los datos estructurados ayuda a que Google una las dos. */
+  mapaUrl: "https://maps.google.com/?cid=5027279795282534052",
+  opinionesUrl: "https://maps.google.com/?cid=5027279795282534052",
+  /** Abre directo la ventana para dejar una opinión en la ficha (el mismo enlace del QR del mostrador). */
+  dejarOpinionUrl: "https://g.page/r/CaReUJBWfMRFEAI/review",
 
   telefonos: LOCAL?.telefonos ?? [
     { mostrar: "(+598) 2403 1024", enlace: "tel:+59824031024" },
@@ -65,8 +68,8 @@ export const SITIO = {
   /** Aviso arriba de todo (feriados, vacaciones): lo escribe el dueño en el sistema. */
   aviso: LOCAL?.aviso ?? null,
 
-  /** Redes sociales: vacías hasta que el negocio confirme cuáles usa. */
-  redes: [] as { nombre: string; url: string }[],
+  /** Redes sociales (Instagram confirmado y cargado en la ficha de Google el 26/11/2026). */
+  redes: [{ nombre: "Instagram", url: "https://www.instagram.com/roleran_sa/" }] as { nombre: string; url: string }[],
 
   /** Cloudflare Web Analytics (sin cookies). Cuenta solo en este dominio; los gráficos están en el panel de
    *  Cloudflare → Analytics → Análisis web. Vacío el token = no cuenta nada. */
