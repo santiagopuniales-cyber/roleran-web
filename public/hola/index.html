@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es-UY">
+<head>
+<meta charset="utf-8"/>
+<!-- Página del código QR del mostrador. Es independiente del resto de la web: no usa Next, no tiene menú y no
+     aparece en Google. El cartel impreso apunta a https://www.roleran.com.uy/hola/ : NO borrar ni cambiar de lugar. -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="robots" content="noindex, follow"/>
+<title>¿Cómo te fue hoy? | Roleran</title>
+<meta name="description" content="Dejá tu opinión sobre Roleran en Google o entrá a la web para ver todo el catálogo."/>
+<meta name="theme-color" content="#139b0c"/>
+<link rel="icon" href="/icon.png"/>
+<link rel="preload" href="/hola/archivo.woff2" as="font" type="font/woff2" crossorigin/>
+<style>
+@font-face{font-family:Archivo;src:url(/hola/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;color-scheme:light}
+body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;overflow-x:hidden;background:#fff;color:#1a1f19;font-family:Archivo,system-ui,sans-serif;line-height:1.35;-webkit-font-smoothing:antialiased}
+.cinta{display:block;width:100%;height:clamp(84px,27vw,190px);flex:none}
+.abajo{transform:rotate(180deg);height:clamp(64px,20vw,150px)}
+main{flex:1;width:100%;max-width:29rem;margin:0 auto;padding:0 20px;display:flex;flex-direction:column;justify-content:center;text-align:center}
+.logo{display:block;width:min(60%,236px);height:auto;margin:0 auto clamp(20px,5.5svh,52px)}
+h1{font-weight:800;font-size:clamp(2rem,10.4vw,3rem);line-height:1.04;letter-spacing:-.022em;text-wrap:balance}
+.bajada{margin:12px auto clamp(22px,4.5svh,40px);font-size:1.125rem;color:#545b51;text-wrap:balance}
+.opciones{display:grid;gap:14px;text-align:left}
+.op{display:grid;grid-template-columns:52px 1fr 24px;gap:16px;align-items:center;min-height:92px;padding:16px;border-radius:18px;color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent;transition:transform .16s ease,background-color .16s ease,border-color .16s ease}
+.op:active{transform:scale(.98)}
+.op:focus-visible{outline:3px solid #020061;outline-offset:3px}
+.op strong{display:block;font-size:1.3125rem;font-weight:750;line-height:1.15;letter-spacing:-.015em}
+.op span span{display:block;margin-top:4px;font-size:1rem}
+.icono{display:grid;place-items:center;width:52px;height:52px;border-radius:50%}
+.opinar{border:2px solid transparent;background:#0c6a08 border-box;color:#fff}
+.opinar .icono{background:#fff}
+.opinar span span{color:#dcefd8}
+.web{background:#fff;border:2px solid #c9cec3}
+.web .icono{background:#eaf4e7;color:#0c6a08}
+.web span span{color:#545b51}
+.web .flecha{color:#0c6a08}
+@media(max-width:350px){.op{gap:12px;padding:12px}.op strong{font-size:1.1875rem}}
+@media(hover:hover){.opinar:hover{background:#0a5a07}.web:hover{border-color:#139b0c;background:#fafcf9}.op:hover .flecha{transform:translateX(3px)}}
+.flecha{transition:transform .16s ease}
+footer{margin:clamp(18px,3.5svh,32px) 0 4px;text-align:center;font-size:.9375rem;color:#626a5f}
+@media(max-height:600px){.cinta{height:64px}.abajo{height:36px}.logo{width:170px;margin-bottom:14px}.op{min-height:78px;padding:12px 16px}}
+@media(prefers-reduced-motion:no-preference){
+.cinta.arriba{animation:baja .7s cubic-bezier(.2,.8,.2,1) both}
+.cinta.abajo{animation:sube .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes baja{from{transform:translateY(-70%)}}
+@keyframes sube{from{transform:translateY(70%) rotate(180deg)}}
+}
+</style>
+</head>
+<body>
+<svg class="cinta arriba" viewBox="0 0 148 40" preserveAspectRatio="none" aria-hidden="true">
+<defs>
+<linearGradient id="v" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#17a30e"/><stop offset=".55" stop-color="#139b0c"/><stop offset="1" stop-color="#0f8609"/></linearGradient>
+<linearGradient id="o" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0c7a07"/><stop offset=".35" stop-color="#074d04"/><stop offset="1" stop-color="#0b6d07"/></linearGradient>
+<linearGradient id="l" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2fbf1c"/><stop offset=".5" stop-color="#7be04a"/><stop offset="1" stop-color="#2fbf1c"/></linearGradient>
+</defs>
+<g id="c">
+<path fill="url(#v)" d="M0 0H148V32C140 20 122 8.9 106 6C84 2 58 10 40 26C26 36 14 38 0 33Z"/>
+<path fill="url(#o)" d="M40 26C58 10 84 2 106 6C122 8.9 140 20 148 32C134 38 118 31 100 22C80 12 56 14 40 26Z"/>
+<path fill="url(#l)" d="M40 26C58 10 84 2 106 6C122 8.9 140 20 148 32C139 21 122 9.8 106 7C84 3.2 59 10.7 40 26Z"/>
+</g>
+</svg>
+<main>
+<img class="logo" src="/hola/logo.webp" width="573" height="144" alt="Roleran"/>
+<h1>¿Cómo te fue hoy?</h1>
+<p class="bajada">Gracias por venir. Contanos cómo te atendimos o seguí en la web.</p>
+<nav class="opciones" aria-label="Opciones">
+<a class="op opinar" href="https://g.page/r/CaReUJBWfMRFEAI/review" rel="noopener">
+<span class="icono"><svg width="28" height="28" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg></span>
+<span><strong>Dejar mi opinión</strong><span>En Google Maps</span></span>
+<svg class="flecha" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+</a>
+<a class="op web" href="/">
+<span class="icono"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 3l8 4.2v9.6L12 21l-8-4.2V7.200zM4 7.200l8 4.300 8-4.300M12 11.500V21"/></svg></span>
+<span><strong>Ir a la web</strong><span>Mirá todo el catálogo</span></span>
+<svg class="flecha" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+</a>
+</nav>
+<footer>Roleran S.A. · Martín García 2287, Montevideo</footer>
+</main>
+<svg class="cinta abajo" viewBox="0 0 148 40" preserveAspectRatio="none" aria-hidden="true"><use href="#c"/></svg>
+<script>
+if(location.hostname==="www.roleran.com.uy"){var s=document.createElement("script");s.defer=true;s.src="https://static.cloudflareinsights.com/beacon.min.js";s.setAttribute("data-cf-beacon",'{"token":"3eb99b344bd84b32badc55e44bb8ff66"}');document.body.appendChild(s)}
+</script>
+</body>
+</html>
