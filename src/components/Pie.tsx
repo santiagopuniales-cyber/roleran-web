@@ -67,7 +67,7 @@ export function Pie() {
             ))}
             <li>
               <a href={SITIO.dejarOpinionUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-10 items-center underline underline-offset-4 hover:text-white md:min-h-0">
-                Dejanos tu opinión en Google
+                Opinar en Google
               </a>
             </li>
           </ul>
